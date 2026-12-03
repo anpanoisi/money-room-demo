@@ -454,3 +454,65 @@ input[type=submit] {
     font-size: 48px;
   }
 }
+/* カテゴリー選択 */
+.category-area {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--panel);
+}
+
+.category-heading {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.sticker-decoration {
+  width: 100%;
+  max-width: 260px;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.category-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 0;
+  padding: 12px 3px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.category-button.selected {
+  border: 2px solid var(--accent);
+  background: var(--accent2);
+  color: var(--accent);
+  box-shadow: 0 3px 10px rgba(120,72,91,.10);
+}
+
+.entry-category {
+  display: inline-block;
+  margin-left: 5px;
+  padding: 3px 7px;
+  border-radius: 10px;
+  background: var(--accent2);
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+}
