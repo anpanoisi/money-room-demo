@@ -1,4 +1,4 @@
-const CACHE = 'money-room-shell-v4';
+const CACHE = 'money-room-shell-v5';
 
 const FILES = [
   './',
