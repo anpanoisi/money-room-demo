@@ -198,10 +198,10 @@ h2 {
 /* なかまたちのイラスト */
 .friends-banner {
   display: block;
-  width: 100% !important;
-  max-width: 100% !important;
+  width: 90%;
+  max-width: 320px;
   min-width: 0;
-  margin: 0 0 14px;
+  margin: 0 auto 14px;
   border-radius: 22px;
   overflow: hidden;
   background: #fff1f6;
@@ -211,9 +211,9 @@ h2 {
 
 .friends-banner img {
   display: block;
-  width: 100% !important;
-  max-width: 100% !important;
-  height: auto !important;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
   object-fit: contain;
   margin: 0 auto;
 }
@@ -301,11 +301,12 @@ h2 {
   margin-bottom: 0;
 }
 
+/* 目標達成のイラスト */
 .goal-art {
-  width: 100%;
-  max-width: 100%;
+  width: 90%;
+  max-width: 320px;
   min-width: 0;
-  margin: 15px 0 18px;
+  margin: 15px auto 18px;
   border-radius: 22px;
   overflow: hidden;
   border: 1px solid #f1d4e1;
@@ -314,9 +315,9 @@ h2 {
 
 .goal-art img {
   display: block;
-  width: 100% !important;
-  max-width: 100% !important;
-  height: auto !important;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
   object-fit: contain;
   margin: 0 auto;
 }
