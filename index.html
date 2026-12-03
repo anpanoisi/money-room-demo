@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="ja">
 <head>
@@ -11,13 +12,23 @@
 </head>
 <body>
   <header class="topbar">
-    <div><div class="eyebrow">MY PRIVATE FINANCE</div><h1>MONEY ROOM <span>♡</span></h1></div>
+    <div>
+      <div class="eyebrow">MY PRIVATE FINANCE</div>
+      <h1>MONEY ROOM <span>♡</span></h1>
+    </div>
     <button class="icon-btn" id="settingsShortcut" aria-label="設定">⚙</button>
   </header>
+
   <main>
-    <div class="friends-banner"><img src="assets/friends.png" alt="MONEY ROOMのなかまたち"></div>
+    <div class="friends-banner">
+      <img src="assets/friends.png" alt="MONEY ROOMのなかまたち">
+    </div>
+
     <section class="hero panel">
-      <div class="hero-top"><span>総資産</span><span class="pill">TOTAL ASSETS</span></div>
+      <div class="hero-top">
+        <span>総資産</span>
+        <span class="pill">TOTAL ASSETS</span>
+      </div>
       <div class="amount" id="totalAssets">¥8,700,000</div>
       <div class="muted small">サンプル表示です。実際の資産額ではありません。</div>
       <div class="asset-breakdown">
@@ -26,39 +37,147 @@
         <div><span>その他</span><b id="otherTotal">¥700,000</b></div>
       </div>
     </section>
+
     <nav class="tabs" aria-label="メニュー">
       <button class="tab active" data-tab="home">ホーム</button>
       <button class="tab" data-tab="budget">家計簿</button>
       <button class="tab" data-tab="assets">資産・投資</button>
       <button class="tab" data-tab="settings">設定</button>
     </nav>
+
     <section class="view active" id="home">
-      <div class="section-heading"><div><div class="eyebrow">THIS MONTH</div><h2>今月の家計</h2></div><span class="month" id="monthLabel"></span></div>
-      <div class="stat-grid">
-        <article class="panel stat"><span>収入</span><strong id="incomeDisplay">¥0</strong></article>
-        <article class="panel stat"><span>支出</span><strong id="expenseDisplay">¥0</strong></article>
-      </div>
-      <article class="panel balance"><span>今月の収支</span><strong id="balanceDisplay">¥0</strong><p class="muted small">家計簿タブから収入・支出を追加できるよ。</p></article>
-      <div class="goal-art"><img src="assets/goal.png" alt="目標達成をお祝いするなかまたち"></div>
-      <div class="section-heading"><h2>最近の記録</h2><button class="text-btn" data-go="budget">一覧を見る →</button></div>
-      <div class="panel list" id="recentList"><p class="muted">まだ記録はありません。</p></div>
-    </section>
-    <section class="view" id="budget">
-      <div class="section-heading"><div><div class="eyebrow">HOUSEHOLD</div><h2>家計簿</h2></div></div>
-      <form class="panel form" id="entryForm">
-        <label>内容<input id="entryName" required maxlength="40" placeholder="例：スーパー"></label>
-        <div class="two-col">
-          <label>金額（円）<input id="entryAmount" required type="number" min="1" step="1" inputmode="numeric" placeholder="3000"></label>
-          <label>種類<select id="entryType"><option value="expense">支出</option><option value="income">収入</option></select></label>
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">THIS MONTH</div>
+          <h2>今月の家計</h2>
         </div>
-        <label>日付<input id="entryDate" type="date" required></label>
+        <span class="month" id="monthLabel"></span>
+      </div>
+
+      <div class="stat-grid">
+        <article class="panel stat">
+          <span>収入</span>
+          <strong id="incomeDisplay">¥0</strong>
+        </article>
+        <article class="panel stat">
+          <span>支出</span>
+          <strong id="expenseDisplay">¥0</strong>
+        </article>
+      </div>
+
+      <article class="panel balance">
+        <span>今月の収支</span>
+        <strong id="balanceDisplay">¥0</strong>
+        <p class="muted small">家計簿タブから収入・支出を追加できるよ。</p>
+      </article>
+
+      <div class="goal-art">
+        <img src="assets/goal.png" alt="目標達成をお祝いするなかまたち">
+      </div>
+
+      <div class="section-heading">
+        <h2>最近の記録</h2>
+        <button class="text-btn" data-go="budget">一覧を見る →</button>
+      </div>
+      <div class="panel list" id="recentList">
+        <p class="muted">まだ記録はありません。</p>
+      </div>
+    </section>
+
+    <section class="view" id="budget">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">HOUSEHOLD</div>
+          <h2>家計簿</h2>
+        </div>
+      </div>
+
+      <form class="panel form" id="entryForm">
+        <label>
+          内容
+          <input id="entryName" required maxlength="40" placeholder="例：スーパー">
+        </label>
+
+        <div class="two-col">
+          <label>
+            金額（円）
+            <input id="entryAmount" required type="number" min="1" step="1" inputmode="numeric" placeholder="3000">
+          </label>
+          <label>
+            種類
+            <select id="entryType">
+              <option value="expense">支出</option>
+              <option value="income">収入</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="category-area" id="categoryArea">
+          <div class="category-heading">
+            <div>
+              <span class="eyebrow">CATEGORY</span>
+              <h3>カテゴリーを選んでね</h3>
+            </div>
+            <span class="category-heart">♡</span>
+          </div>
+
+          <div class="sticker-decoration">
+            <img src="assets/sticker-sheet.jpg" alt="MONEY ROOMのステッカー">
+          </div>
+
+          <div class="category-grid">
+            <button type="button" class="category-button selected" data-category="food">
+              <span>🍚</span><b>食費</b>
+            </button>
+            <button type="button" class="category-button" data-category="daily">
+              <span>🧺</span><b>日用品</b>
+            </button>
+            <button type="button" class="category-button" data-category="transport">
+              <span>🚗</span><b>交通費</b>
+            </button>
+            <button type="button" class="category-button" data-category="home">
+              <span>🏠</span><b>住居費</b>
+            </button>
+            <button type="button" class="category-button" data-category="beauty">
+              <span>💄</span><b>美容</b>
+            </button>
+            <button type="button" class="category-button" data-category="medical">
+              <span>🏥</span><b>医療</b>
+            </button>
+            <button type="button" class="category-button" data-category="leisure">
+              <span>🎀</span><b>娯楽</b>
+            </button>
+            <button type="button" class="category-button" data-category="other">
+              <span>🌷</span><b>その他</b>
+            </button>
+          </div>
+        </div>
+
+        <label>
+          日付
+          <input id="entryDate" type="date" required>
+        </label>
+
         <button class="primary" type="submit">記録を追加する</button>
       </form>
-      <div class="section-heading"><h2>記録一覧</h2><button class="text-btn" id="clearEntries">全記録を消去</button></div>
-      <div class="panel list" id="entryList"><p class="muted">まだ記録はありません。</p></div>
+
+      <div class="section-heading">
+        <h2>記録一覧</h2>
+        <button class="text-btn" id="clearEntries">全記録を消去</button>
+      </div>
+      <div class="panel list" id="entryList">
+        <p class="muted">まだ記録はありません。</p>
+      </div>
     </section>
+
     <section class="view" id="assets">
-      <div class="section-heading"><div><div class="eyebrow">MY ASSETS</div><h2>資産・投資</h2></div></div>
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">MY ASSETS</div>
+          <h2>資産・投資</h2>
+        </div>
+      </div>
+
       <div class="panel form">
         <p class="muted small">試作品では金額を手入力するデモです。金融機関とは接続されていません。</p>
         <label>預金（円）<input id="cashInput" type="number" min="0" step="1" inputmode="numeric"></label>
@@ -66,25 +185,63 @@
         <label>その他（円）<input id="otherInput" type="number" min="0" step="1" inputmode="numeric"></label>
         <button class="primary" id="saveAssets">資産額を保存</button>
       </div>
-      <div class="panel note"><b>今後追加する機能</b><p>楽天証券・銀行・カード連携、保有銘柄、NISA、資産推移グラフ、CSV取込。</p></div>
+
+      <div class="panel note">
+        <b>今後追加する機能</b>
+        <p>楽天証券・銀行・カード連携、保有銘柄、NISA、資産推移グラフ、CSV取込。</p>
+      </div>
     </section>
+
     <section class="view" id="settings">
-      <div class="section-heading"><div><div class="eyebrow">PERSONALIZE</div><h2>デザイン設定</h2></div></div>
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">PERSONALIZE</div>
+          <h2>デザイン設定</h2>
+        </div>
+      </div>
+
       <div class="panel form">
-        <label>テーマ<select id="themeSelect"><option value="feminine">フェミニン</option><option value="natural">ナチュラル</option><option value="simple">シンプル</option><option value="luxury">ラグジュアリー</option></select></label>
-        <label>画面モード<select id="modeSelect"><option value="light">ライト</option><option value="dark">ダーク</option></select></label>
-        <label>ホーム表示<select id="homeSelect"><option value="assets">総資産を大きく表示</option><option value="budget">今月の収支を大きく表示</option><option value="invest">投資損益を大きく表示</option></select></label>
+        <label>
+          テーマ
+          <select id="themeSelect">
+            <option value="feminine">フェミニン</option>
+            <option value="natural">ナチュラル</option>
+            <option value="simple">シンプル</option>
+            <option value="luxury">ラグジュアリー</option>
+          </select>
+        </label>
+        <label>
+          画面モード
+          <select id="modeSelect">
+            <option value="light">ライト</option>
+            <option value="dark">ダーク</option>
+          </select>
+        </label>
+        <label>
+          ホーム表示
+          <select id="homeSelect">
+            <option value="assets">総資産を大きく表示</option>
+            <option value="budget">今月の収支を大きく表示</option>
+            <option value="invest">投資損益を大きく表示</option>
+          </select>
+        </label>
         <button class="primary" id="saveDesign">デザインを保存</button>
       </div>
+
       <div class="panel note">
         <b>データの保存について</b>
         <p>この試作品は、入力内容をこのブラウザ内に保存するデモです。端末内の保存だけで、暗号化クラウド・機種変更時の復元・Face IDロックはまだ実装されていません。</p>
         <p><b>実際の銀行情報、カード情報、証券口座情報、パスワードは入力しないでください。</b></p>
       </div>
+
       <button class="secondary" id="exportData">デモデータを書き出す（JSON）</button>
-      <label class="import-label">バックアップJSONを読み込む<input id="importData" type="file" accept="application/json"></label>
+      <label class="import-label">
+        バックアップJSONを読み込む
+        <input id="importData" type="file" accept="application/json">
+      </label>
     </section>
   </main>
+
   <footer>Made for your own little MONEY ROOM ♡</footer>
   <script src="app.js"></script>
 </body>
