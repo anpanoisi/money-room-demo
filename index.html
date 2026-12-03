@@ -10,26 +10,12 @@
   <title>MONEY ROOM</title>
 </head>
 <body>
-
-<div class="mr-world" aria-label="MONEY ROOMのなかまたち">
-  <span class="mr-bubble">♡ ちいかわ</span>
-  <span class="mr-bubble">☁ ハチワレ</span>
-  <span class="mr-bubble">♪ うさぎ</span>
-  <span class="mr-bubble">✿ モモンガ</span>
-  <span class="mr-bubble">☕ くりまんじゅう</span>
-  <span class="mr-bubble">📚 古本屋</span>
-  <span class="mr-bubble">★ ラッコ</span>
-  <span class="mr-bubble">✧ シーサー</span>
-  <span class="mr-bubble">⚒ 鎧さんたち</span>
-</div>
-<div class="mr-note">みんなでつくる、ちいさなMONEY ROOM。今日のお金のことも、これからの楽しみも、ここにまとめよう。</div>
-
   <header class="topbar">
     <div><div class="eyebrow">MY PRIVATE FINANCE</div><h1>MONEY ROOM <span>♡</span></h1></div>
     <button class="icon-btn" id="settingsShortcut" aria-label="設定">⚙</button>
   </header>
-
   <main>
+    <div class="friends-banner"><img src="assets/friends.png" alt="MONEY ROOMのなかまたち"></div>
     <section class="hero panel">
       <div class="hero-top"><span>総資産</span><span class="pill">TOTAL ASSETS</span></div>
       <div class="amount" id="totalAssets">¥8,700,000</div>
@@ -40,14 +26,12 @@
         <div><span>その他</span><b id="otherTotal">¥700,000</b></div>
       </div>
     </section>
-
     <nav class="tabs" aria-label="メニュー">
       <button class="tab active" data-tab="home">ホーム</button>
       <button class="tab" data-tab="budget">家計簿</button>
       <button class="tab" data-tab="assets">資産・投資</button>
       <button class="tab" data-tab="settings">設定</button>
     </nav>
-
     <section class="view active" id="home">
       <div class="section-heading"><div><div class="eyebrow">THIS MONTH</div><h2>今月の家計</h2></div><span class="month" id="monthLabel"></span></div>
       <div class="stat-grid">
@@ -55,10 +39,10 @@
         <article class="panel stat"><span>支出</span><strong id="expenseDisplay">¥0</strong></article>
       </div>
       <article class="panel balance"><span>今月の収支</span><strong id="balanceDisplay">¥0</strong><p class="muted small">家計簿タブから収入・支出を追加できるよ。</p></article>
+      <div class="goal-art"><img src="assets/goal.png" alt="目標達成をお祝いするなかまたち"></div>
       <div class="section-heading"><h2>最近の記録</h2><button class="text-btn" data-go="budget">一覧を見る →</button></div>
       <div class="panel list" id="recentList"><p class="muted">まだ記録はありません。</p></div>
     </section>
-
     <section class="view" id="budget">
       <div class="section-heading"><div><div class="eyebrow">HOUSEHOLD</div><h2>家計簿</h2></div></div>
       <form class="panel form" id="entryForm">
@@ -73,7 +57,6 @@
       <div class="section-heading"><h2>記録一覧</h2><button class="text-btn" id="clearEntries">全記録を消去</button></div>
       <div class="panel list" id="entryList"><p class="muted">まだ記録はありません。</p></div>
     </section>
-
     <section class="view" id="assets">
       <div class="section-heading"><div><div class="eyebrow">MY ASSETS</div><h2>資産・投資</h2></div></div>
       <div class="panel form">
@@ -85,7 +68,6 @@
       </div>
       <div class="panel note"><b>今後追加する機能</b><p>楽天証券・銀行・カード連携、保有銘柄、NISA、資産推移グラフ、CSV取込。</p></div>
     </section>
-
     <section class="view" id="settings">
       <div class="section-heading"><div><div class="eyebrow">PERSONALIZE</div><h2>デザイン設定</h2></div></div>
       <div class="panel form">
@@ -103,7 +85,6 @@
       <label class="import-label">バックアップJSONを読み込む<input id="importData" type="file" accept="application/json"></label>
     </section>
   </main>
-
   <footer>Made for your own little MONEY ROOM ♡</footer>
   <script src="app.js"></script>
 </body>
