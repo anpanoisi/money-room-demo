@@ -7,7 +7,7 @@ const FILES = [
   './app.js',
   './manifest.webmanifest',
   './assets/friends.png',
-  './assets/IMG_2182.jpeg',
+  './assets/IMG_2184.jpeg',
   './assets/goal.png',
   './assets/sticker-sheet.jpg'
 ];
