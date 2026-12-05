@@ -248,4 +248,5 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
 }
 
 document.querySelector('.balance').after($('entryForm'));
+$('entryForm').after(document.querySelector('.hero'));
 render();
