@@ -602,3 +602,15 @@ input[type=submit] {
 #home .goal-art {
   margin-top: 12px;
 }
+/* トップイラストを横幅いっぱいに */
+.friends-banner {
+  width: 100%;
+  max-width: none;
+  margin: 0 auto 8px;
+}
+
+.friends-banner img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
