@@ -523,3 +523,82 @@ input[type=submit] {
   object-fit: contain;
   display: block;
 }
+
+/* ホーム画面をコンパクトに */
+.hero {
+  padding: 12px 15px;
+}
+
+.amount {
+  font-size: clamp(25px, 7vw, 32px);
+  margin: 5px 0 1px;
+}
+
+.asset-breakdown {
+  margin-top: 8px;
+  padding-top: 8px;
+  gap: 5px;
+}
+
+.friends-banner {
+  width: 72%;
+  max-width: 230px;
+  margin-bottom: 8px;
+}
+
+.tabs {
+  margin: 10px 0 14px;
+}
+
+#home .section-heading {
+  margin-top: 12px;
+  margin-bottom: 8px;
+}
+
+#home .stat {
+  padding: 10px 12px;
+}
+
+#home .stat strong {
+  font-size: 18px;
+  margin-top: 4px;
+}
+
+#home .balance {
+  padding: 10px 12px;
+  margin-top: 7px;
+}
+
+#home .balance strong {
+  font-size: 21px;
+  margin-top: 4px;
+}
+
+#home .form {
+  padding: 12px;
+  gap: 9px;
+  margin-top: 10px;
+}
+
+#home .form input,
+#home .form select {
+  padding: 9px;
+}
+
+#home .category-grid {
+  gap: 5px;
+}
+
+#home .category-button {
+  padding: 6px 2px;
+  gap: 3px;
+}
+
+#home .category-icon {
+  width: 42px;
+  height: 42px;
+}
+
+#home .goal-art {
+  margin-top: 12px;
+}
