@@ -516,3 +516,10 @@ input[type=submit] {
   font-size: 10px;
   font-weight: 700;
 }
+/* カテゴリー画像 */
+.category-icon {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  display: block;
+}
